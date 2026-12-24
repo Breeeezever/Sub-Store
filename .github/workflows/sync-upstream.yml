@@ -2,7 +2,7 @@ name: Sync upstream (anchored)
 
 on:
   schedule:
-    - cron: "21 15 * * *"
+    - cron: "21 15 * * 3"
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
       UPSTREAM: "sub-store-org/Sub-Store"
       UPSTREAM_BRANCH: "master"
       FORK_BRANCH: "master"
-      BIWEEKLY: "false"
+      BIWEEKLY: "true"
       SNAPSHOT_BASE: ""
     steps:
       - name: Sync and verify the default branch
